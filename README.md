@@ -18,14 +18,14 @@ and a contact path that actually works.
 AI can build pages faster every month, but the human touch — understanding
 the customer, the city and the business — is what makes a website earn calls.
 
-## Free design skills for business owners
+## Free Claude skill for business owners
 
-I share small, practical AI skills that help business owners check and
-improve their own websites:
+I share a practical Claude AI skill that builds a complete WordPress
+website with Elementor native widgets only — fully responsive, no custom
+code, with section-relevant images placed automatically:
 
-👉 **[Design Skills for Business Owners](https://github.com/sohagkabir240/design-skills-for-business-owners)**
-— homepage trust audit, mobile call-ready design, landing pages,
-redesign without losing rankings, and AI-search-ready design.
+👉 **[Elementor Native Website Builder](https://github.com/sohagkabir240/design-skills-for-business-owners)**
+— desktop, tablet and mobile design included.
 
 ## Connect
 
