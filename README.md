@@ -1,16 +1,39 @@
-## Hi there 👋
+# Hi, I'm Shahriar Kabir Sohag 👋
 
-<!--
-**sohagkabir240/sohagkabir240** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**WordPress Website Designer & Developer** — I build fast, responsive,
+SEO-friendly websites for businesses.
 
-Here are some ideas to get you started:
+- 🎨 **80% Website Design** — WordPress, Elementor, responsive UI, landing pages
+- 🔍 **20% SEO** — on-page SEO, local SEO basics, AI-search-ready structure
+- 💼 Web Developer at **SEO SERVICE CARE**
+- 📍 Dinajpur, Bangladesh · working with clients remotely
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## What I care about
+
+A website is not decoration. In the first five seconds a visitor should know
+what you do, where you serve, why they can trust you, and how to call you.
+I design for that moment — mobile first, clear headings, real proof,
+and a contact path that actually works.
+
+AI can build pages faster every month, but the human touch — understanding
+the customer, the city and the business — is what makes a website earn calls.
+
+## Free design skills for business owners
+
+I share small, practical AI skills that help business owners check and
+improve their own websites:
+
+👉 **[Design Skills for Business Owners](https://github.com/sohagkabir240/design-skills-for-business-owners)**
+— homepage trust audit, mobile call-ready design, landing pages,
+redesign without losing rankings, and AI-search-ready design.
+
+## Connect
+
+- 💼 LinkedIn: [Shahriar Kabir Sohag](https://www.linkedin.com/in/shahriar-kabir-sohag)
+- ▶️ YouTube: [SiteGrow Tips](https://www.youtube.com/@SiteGrowTips) —
+  simple website and SEO tips for business owners
+
+## Tools I use
+
+`WordPress` · `Elementor` · `HTML5` · `CSS3` · `JavaScript` · `PHP` ·
+`MySQL` · `Responsive Design` · `On-Page SEO` · `Google Search Console`
